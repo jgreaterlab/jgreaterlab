@@ -1,21 +1,21 @@
 <div align="center">
 
 <a href="https://jgreaterlab.com/firmenauftritt/">
-  <img src="https://raw.githubusercontent.com/jgreaterlab/jgreaterlab/main/assets/company-banner-jgreater.png?v=2" alt="JGREATER Lab — AI-Native Software Engineering & Product Studio" width="100%" />
+  <img src="https://raw.githubusercontent.com/jgreaterlab/jgreaterlab/main/assets/company-banner-jgreater.png?v=2" alt="JGREATER — Hilfe zur Selbsthilfe mit den aktuellen Coding-Tools" width="100%" />
 </a>
 
 <br /><br />
 
 <p>
-  <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER%20Lab-Firmenauftritt-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="JGREATER Lab Firmenauftritt" /></a>
+  <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER-Firmenauftritt-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="JGREATER Firmenauftritt" /></a>
   <a href="https://catchtex.app"><img src="https://img.shields.io/badge/CatchTex.app-Live%20Demo%20ohne%20Login-06b6d4?style=for-the-badge&logo=lightning&logoColor=white" alt="CatchTex.app Live Demo" /></a>
   <a href="https://lokalbeat.jgreaterlab.com/"><img src="https://img.shields.io/badge/LokalBeat-Regional--Radar-3b82f6?style=for-the-badge" alt="LokalBeat" /></a>
-  <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Erstgespr%C3%A4ch-anfragen-1e293b?style=for-the-badge&logo=maildotru&logoColor=white" alt="Kontakt" /></a>
+  <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Gratis%20Erstgespr%C3%A4ch-anfragen-1e293b?style=for-the-badge&logo=maildotru&logoColor=white" alt="Gratis Erstgespräch" /></a>
 </p>
 
-**AI-Native Software Studio aus Scheibbs (Österreich) — geführt von Ing. Johann Größbacher.**<br />
-Wir bauen produktive KI-Webapplikationen, MCP-Systeme, interaktive 3D-/Digital-Twin-Simulationen<br />
-und unterstützen Unternehmen & Teams dabei, moderne KI-Entwicklungswerkzeuge selbst sicher einzusetzen.
+**KI-Beratung & Hilfe zur Selbsthilfe mit modernen Coding-Tools — Ing. Johann Größbacher (Scheibbs, Österreich).**<br />
+Für **Privatpersonen und kleine Unternehmen (KMU)** im Mostviertel & remote im DACH-Raum:<br />
+Kein Black-Box-Projekt und keine Agenturabhängigkeit — wir richten die Tools gemeinsam ein, bauen erste Ergebnisse an Ihrem echten Fall, und danach sitzen Sie selbst am Steuer.
 
 </div>
 
@@ -49,39 +49,41 @@ https://github.com/user-attachments/assets/e57a31ed-f4a0-43ab-a205-67fa260f69b1
 
 ---
 
-## Produkte & Projekte aus dem JGREATER Lab
+## Produkte & Angebote aus dem JGREATER Lab
 
-| Projekt | Bereich | Beschreibung | Link |
+| Projekt / Angebot | Bereich | Beschreibung | Link |
 | :--- | :--- | :--- | :--- |
 | **CatchTex.app** | AI Workspace & PWA | Local-First Wissens- & Team-Workspace mit Tex-Agent, MCP-Server & Mini-Apps | [catchtex.app](https://catchtex.app) |
 | **LokalBeat** | Regional-Radar | Regionale Events, Tipps & lokale Highlights — nahtlos verzahnt mit CatchTex.app | [lokalbeat.jgreaterlab.com](https://lokalbeat.jgreaterlab.com/) |
-| **K.I.K.I.** | KI-Assistenzsystem | Maßgeschneiderte KI-Assistenten & Workflow-Automatisierung für den Praxisalltag | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
-| **KI-Coding Enablement** | Beratung & Coaching | *Hilfe zur Selbsthilfe*: Teams & KMU lernen, mit modernen KI-Coding-Tools eigene Lösungen zu bauen | [Erstgespräch](https://jgreaterlab.com/firmenauftritt/#kontakt) |
+| **K.I.K.I.** | KI-Assistenzsystem | Persönlicher KI-Assistent am Rechner (Cursor, OpenClaw, Gemini, Sprache & Avatar) | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
+| **KI-Beratung & Schulung** | Privat & KMU | *Hilfe zur Selbsthilfe*: Erstgespräch (gratis), Starterpaket, Intensiv-Workshop & Fallbegleitung | [Erstgespräch](https://jgreaterlab.com/firmenauftritt/#kontakt) |
 
 ---
 
-## Leistungen für Unternehmen & Entwicklerteams
+## Angebote für Privatpersonen & KMU
+
+*Drei Schritte — dann sitzen Sie selbst am Steuer. Auch ohne Programmierkenntnisse.*
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>KI-Webapps & MCP</h3>
-      <p>Produktionsreife Full-Stack-Webapps (Next.js, TypeScript, MySQL) mit durchdachter KI-Integration, Agent-Tools, Hybrid-Search und klarer Kosten- & Sicherheitskontrolle.</p>
+      <h3>1. Gratis Erstgespräch</h3>
+      <p>Unverbindliches Kennenlernen (vor Ort in Scheibbs/Mostviertel, telefonisch oder online). Wir analysieren Ihr Vorhaben und klären, wie Sie teure Softwarelizenzen und veraltete Programme ablösen können.</p>
     </td>
     <td width="33%" valign="top">
-      <h3>3D, WebGL & Digital Twins</h3>
-      <p>Interaktive Browser-Simulationen mit Three.js/WebGL, digitale Zwillinge, Robotik-Visualisierungen und schnelle Funktions-Prototypen ohne Overhead.</p>
+      <h3>2. Starterpaket &amp; Workshop</h3>
+      <p>Cursor, Gemini, Google AI Studio &amp; Hosting direkt an Ihrem echten Fall einrichten: Excel → App, Wissensdatenbanken, KI-Assistenten, Websites, Automationen oder kreative Projekte (Text, Bild, Audio, Video).</p>
     </td>
     <td width="33%" valign="top">
-      <h3>KI-Coding Coaching</h3>
-      <p>Praxisnahes Sparring für Einzelpersonen, Gründer und KMU: Von der Idee über Architektur bis zum sauberen Deployment mit modernen AI-Coding-Workflows.</p>
+      <h3>3. Fallbegleitung (Co-Build)</h3>
+      <p>Kein Black-Box-Projekt: Gemeinsam bauen wir Ihren ersten echten Live-Baustein (z. B. Prototyp, Tool oder Assistent) — und danach entwickeln Sie selbstständig weiter.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Kern-Stack im Studio
+## Werkzeuge & Stack im Einsatz
 
 <p>
   <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
@@ -100,10 +102,10 @@ https://github.com/user-attachments/assets/e57a31ed-f4a0-43ab-a205-67fa260f69b1
 
 <div align="center">
 
-**Interesse an einer Zusammenarbeit, einer individuellen KI-Webapp oder einem Sparring-Gespräch?**
+**Neugierig, was mit den aktuellen Coding-Tools für Sie oder Ihr kleines Unternehmen möglich ist? Das Erstgespräch ist gratis & unverbindlich.**
 
 **[jgreaterlab.com/firmenauftritt](https://jgreaterlab.com/firmenauftritt/)** · **[catchtex.app](https://catchtex.app)** · **[j.groessbacher@jgreaterlab.com](mailto:j.groessbacher@jgreaterlab.com)**
 
-<sub>Ing. Johann Größbacher · JGREATER Lab · Scheibbs, Mostviertel (Österreich)</sub>
+<sub>Ing. Johann Größbacher · JGREATER · 3270 Scheibbs, Mostviertel (Österreich)</sub>
 
 </div>
