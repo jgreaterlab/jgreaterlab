@@ -9,7 +9,7 @@
 <p>
   <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER%20Lab-Firmenauftritt-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="JGREATER Lab Firmenauftritt" /></a>
   <a href="https://catchtex.app"><img src="https://img.shields.io/badge/CatchTex.app-Live%20Demo%20ohne%20Login-06b6d4?style=for-the-badge&logo=lightning&logoColor=white" alt="CatchTex.app Live Demo" /></a>
-  <a href="https://lokalbeat.jgreaterlab.com"><img src="https://img.shields.io/badge/LokalBeat-Regional--Radar-3b82f6?style=for-the-badge" alt="LokalBeat" /></a>
+  <a href="https://lokalbeat.jgreaterlab.com/"><img src="https://img.shields.io/badge/LokalBeat-Regional--Radar-3b82f6?style=for-the-badge" alt="LokalBeat" /></a>
   <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Erstgespr%C3%A4ch-anfragen-1e293b?style=for-the-badge&logo=maildotru&logoColor=white" alt="Kontakt" /></a>
 </p>
 
@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/e57a31ed-f4a0-43ab-a205-67fa260f69b1
 | Projekt | Bereich | Beschreibung | Link |
 | :--- | :--- | :--- | :--- |
 | **CatchTex.app** | AI Workspace & PWA | Local-First Wissens- & Team-Workspace mit Tex-Agent, MCP-Server & Mini-Apps | [catchtex.app](https://catchtex.app) |
-| **LokalBeat** | Regional-Radar | Regionale Events, Tipps & lokale Highlights — nahtlos verzahnt mit CatchTex.app | [lokalbeat.jgreaterlab.com](https://lokalbeat.jgreaterlab.com) |
+| **LokalBeat** | Regional-Radar | Regionale Events, Tipps & lokale Highlights — nahtlos verzahnt mit CatchTex.app | [lokalbeat.jgreaterlab.com](https://lokalbeat.jgreaterlab.com/) |
 | **K.I.K.I.** | KI-Assistenzsystem | Maßgeschneiderte KI-Assistenten & Workflow-Automatisierung für den Praxisalltag | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
 | **KI-Coding Enablement** | Beratung & Coaching | *Hilfe zur Selbsthilfe*: Teams & KMU lernen, mit modernen KI-Coding-Tools eigene Lösungen zu bauen | [Erstgespräch](https://jgreaterlab.com/firmenauftritt/#kontakt) |
 
