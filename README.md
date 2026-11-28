@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER%20Lab-Firmenauftritt-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="JGREATER Lab Firmenauftritt" /></a>
-  <a href="https://catchtex.app"><img src="https://img.shields.io/badge/CatchTex.app-Live%20Demo%20ohne%20Login-06b6d4?style=for-the-badge&logo=lightning&logoColor=white" alt="CatchTex Live Demo" /></a>
+  <a href="https://catchtex.app"><img src="https://img.shields.io/badge/CatchTex.app-Live%20Demo%20ohne%20Login-06b6d4?style=for-the-badge&logo=lightning&logoColor=white" alt="CatchTex.app Live Demo" /></a>
   <a href="https://lokalbeat.jgreaterlab.com"><img src="https://img.shields.io/badge/LokalBeat-Regional--Radar-3b82f6?style=for-the-badge" alt="LokalBeat" /></a>
   <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Erstgespr%C3%A4ch-anfragen-1e293b?style=for-the-badge&logo=maildotru&logoColor=white" alt="Kontakt" /></a>
 </p>
@@ -25,15 +25,15 @@ und unterstützen Unternehmen & Teams dabei, moderne KI-Entwicklungswerkzeuge se
 
 <div align="center">
   <a href="https://catchtex.app">
-    <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex/main/assets/hero-catchtex.png" alt="CatchTex Live-Demo Vorschau — Desktop & Mobile" width="100%" />
+    <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex.app/main/assets/hero-catchtex.png" alt="CatchTex.app Live-Demo Vorschau — Desktop & Mobile" width="100%" />
   </a>
 </div>
 
 <br />
 
-**[CatchTex](https://catchtex.app)** ist unser **Local-First AI-Workspace** für Links, Notizen, PDFs, Sprachmemos, E-Mails und Team-Boards — **sofort im Browser ohne Login testbar** und als PWA auf Handy & Desktop installierbar.
+**[CatchTex.app](https://catchtex.app)** ist unser **Local-First AI-Workspace** für Links, Notizen, PDFs, Sprachmemos, E-Mails und Team-Boards — **sofort im Browser ohne Login testbar** und als PWA auf Handy & Desktop installierbar.
 
-Für Entwickler besonders spannend im Showcase-Repository [**`jgreaterlab/catchtex`**](https://github.com/jgreaterlab/catchtex):
+Für Entwickler besonders spannend im Showcase-Repository [**`jgreaterlab/catchtex.app`**](https://github.com/jgreaterlab/catchtex.app):
 
 - **Eingebauter MCP-Server (`2025-03-26`)** — verbindet das persönliche Archiv direkt mit Claude, Cursor & lokalen AI-Agents (`/api/mcp`)
 - **Hybrid-Suche + Reciprocal Rank Fusion (RRF)** — kombiniert Keyword-, Vektor- & Graph-Retrieval ohne externe Vector-DB
@@ -45,7 +45,7 @@ Für Entwickler besonders spannend im Showcase-Repository [**`jgreaterlab/catcht
 
 https://github.com/user-attachments/assets/e57a31ed-f4a0-43ab-a205-67fa260f69b1
 
-> **[Alle Details, Architektur & Live-Screenshots im CatchTex-Showcase ansehen →](https://github.com/jgreaterlab/catchtex)**
+> **[Alle Details, Architektur & Live-Screenshots im CatchTex.app-Showcase ansehen →](https://github.com/jgreaterlab/catchtex.app)**
 
 ---
 
@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/e57a31ed-f4a0-43ab-a205-67fa260f69b1
 | Projekt | Bereich | Beschreibung | Link |
 | :--- | :--- | :--- | :--- |
 | **CatchTex.app** | AI Workspace & PWA | Local-First Wissens- & Team-Workspace mit Tex-Agent, MCP-Server & Mini-Apps | [catchtex.app](https://catchtex.app) |
-| **LokalBeat** | Regional-Radar | Regionale Events, Tipps & lokale Highlights — nahtlos verzahnt mit CatchTex | [lokalbeat.jgreaterlab.com](https://lokalbeat.jgreaterlab.com) |
+| **LokalBeat** | Regional-Radar | Regionale Events, Tipps & lokale Highlights — nahtlos verzahnt mit CatchTex.app | [lokalbeat.jgreaterlab.com](https://lokalbeat.jgreaterlab.com) |
 | **K.I.K.I.** | KI-Assistenzsystem | Maßgeschneiderte KI-Assistenten & Workflow-Automatisierung für den Praxisalltag | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
 | **Birkis Studio** | 3D, Digital Twins & Robotics | Interaktive 3D-Visualisierung, Robotik-Simulation & Gemini-Robotics-Prototypen | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
 | **TimberFlow** | Branchen-Software | Praxisnahe Planungs- & Prozess-Software aus realen Betriebsanforderungen | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
