@@ -56,7 +56,6 @@ https://github.com/user-attachments/assets/e57a31ed-f4a0-43ab-a205-67fa260f69b1
 | **CatchTex.app** | AI Workspace & PWA | Local-First Wissens- & Team-Workspace mit Tex-Agent, MCP-Server & Mini-Apps | [catchtex.app](https://catchtex.app) |
 | **LokalBeat** | Regional-Radar | Regionale Events, Tipps & lokale Highlights — nahtlos verzahnt mit CatchTex.app | [lokalbeat.jgreaterlab.com](https://lokalbeat.jgreaterlab.com) |
 | **K.I.K.I.** | KI-Assistenzsystem | Maßgeschneiderte KI-Assistenten & Workflow-Automatisierung für den Praxisalltag | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
-| **Birkis Studio** | 3D, Digital Twins & Robotics | Interaktive 3D-Visualisierung, Robotik-Simulation & Gemini-Robotics-Prototypen | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
 | **TimberFlow** | Branchen-Software | Praxisnahe Planungs- & Prozess-Software aus realen Betriebsanforderungen | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
 | **KI-Coding Enablement** | Beratung & Coaching | *Hilfe zur Selbsthilfe*: Teams & KMU lernen, mit modernen KI-Coding-Tools eigene Lösungen zu bauen | [Erstgespräch](https://jgreaterlab.com/firmenauftritt/#kontakt) |
 
