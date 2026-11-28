@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://jgreaterlab.com/firmenauftritt/">
-  <img src="https://raw.githubusercontent.com/jgreaterlab/jgreaterlab/main/assets/company-banner-jgreater.png" alt="JGREATER Lab — AI-Native Software Engineering & Product Studio" width="100%" />
+  <img src="https://raw.githubusercontent.com/jgreaterlab/jgreaterlab/main/assets/company-banner-jgreater.png?v=2" alt="JGREATER Lab — AI-Native Software Engineering & Product Studio" width="100%" />
 </a>
 
 <br /><br />
 
 <p>
-  <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER%20Lab-Firmenauftritt-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="JGREATER Lab Firmenauftritt" /></a>
+  <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER%20Lab-Firmenauftritt-dc2626?style=for-the-badge&logo=vercel&logoColor=white" alt="JGREATER Lab Firmenauftritt" /></a>
   <a href="https://catchtex.app"><img src="https://img.shields.io/badge/CatchTex.app-Live%20Demo%20ohne%20Login-06b6d4?style=for-the-badge&logo=lightning&logoColor=white" alt="CatchTex.app Live Demo" /></a>
   <a href="https://lokalbeat.jgreaterlab.com"><img src="https://img.shields.io/badge/LokalBeat-Regional--Radar-3b82f6?style=for-the-badge" alt="LokalBeat" /></a>
   <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Erstgespr%C3%A4ch-anfragen-1e293b?style=for-the-badge&logo=maildotru&logoColor=white" alt="Kontakt" /></a>
