@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/e57a31ed-f4a0-43ab-a205-67fa260f69b1
 | Projekt / Angebot | Bereich | Beschreibung | Link |
 | :--- | :--- | :--- | :--- |
 | **CatchTex.app** | AI Workspace & PWA | Local-First Wissens- & Team-Workspace mit Tex-Agent, MCP-Server & Mini-Apps | [catchtex.app](https://catchtex.app) |
-| **LokalBeat** | Regional-Radar | Regionale Events, Tipps & lokale Highlights — nahtlos verzahnt mit CatchTex.app | [lokalbeat.jgreaterlab.com](https://lokalbeat.jgreaterlab.com/) |
+| **LokalBeat** | Regional-Radar | Regionale Events, Tipps & lokale Highlights — nahtlos verzahnt mit CatchTex.app | [lokalbeat.jgreaterlab.com](https://lokalbeat.jgreaterlab.com/) · [Showcase](https://github.com/jgreaterlab/lokalbeat) |
 | **K.I.K.I.** | KI-Assistenzsystem | Persönlicher KI-Assistent am Rechner (Cursor, OpenClaw, Gemini, Sprache & Avatar) | [jgreaterlab.com](https://jgreaterlab.com/firmenauftritt/) |
 | **KI-Beratung & Schulung** | Privat & KMU | *Hilfe zur Selbsthilfe*: Erstgespräch (gratis), Starterpaket, Intensiv-Workshop & Fallbegleitung | [Erstgespräch](https://jgreaterlab.com/firmenauftritt/#kontakt) |
 
